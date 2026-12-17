@@ -38,6 +38,14 @@ section h2{font-size:24px;margin:0 0 16px}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .skills h3{margin:0 0 6px;font-size:16px}
 .skills ul{margin:0;padding-left:18px;font-size:15px}
+.modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.module{display:flex;flex-direction:column;gap:8px;min-height:170px;padding:26px;border-radius:10px;text-decoration:none;color:#fff;background:var(--side);transition:transform .15s ease,background .15s ease}
+.module:nth-child(2){background:var(--accent)}.module:nth-child(3){background:#3d5a66}.module:nth-child(4){background:#5b6b4f}
+.module:hover{color:#fff;transform:translateY(-3px);background:#14201f}
+.m-title{font-size:22px;font-weight:700}
+.m-desc{font-size:15px;color:#e1e7e5;flex-grow:1}
+.m-go{font-size:14px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.module{transition:none}.module:hover{transform:none}}
 .button{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:12px 22px;border-radius:6px;font-weight:600;font-size:15px}
 .button:hover{background:var(--accent-dark);color:#fff}
 .button.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
@@ -64,6 +72,8 @@ footer{color:var(--muted);font-size:14px;margin-top:24px}
 .timeline li{grid-template-columns:1fr;gap:2px}
 }
 @media (max-width:600px){
+.modules{grid-template-columns:1fr}
+.module{min-height:120px}
 body{font-size:15px}
 #sidebar{padding:28px 20px 22px}
 .avatar{width:64px;height:64px;font-size:26px}
