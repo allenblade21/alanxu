@@ -31,6 +31,8 @@ section h2{font-size:24px;margin:0 0 16px}
 .work h3{margin:12px 0 4px;font-size:17px}
 .work h3 a{color:var(--ink);text-decoration:none}.work h3 a:hover{color:var(--accent)}
 .work p{margin:0;font-size:15px}
+.work.card{border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.work.card h3{margin:0 0 6px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
 .tags li{background:var(--tint);color:var(--accent-dark);font-size:13px;padding:3px 10px;border-radius:999px}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
