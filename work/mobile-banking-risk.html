@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile banking security risk assessment | Alan</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header id="sidebar">
+  <div>
+    <a href="../index.html" style="text-decoration:none"><div class="avatar" aria-hidden="true">A</div></a>
+    <h1><strong>Alan</strong></h1>
+    <p>Digital identity · eKYC · Artificial Intelligence</p>
+    <ul class="side-nav">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#work">Selected work</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+  <ul class="side-links">
+    <li><a href="[LINKEDIN_URL]">LinkedIn</a></li>
+    <li><a href="https://github.com/allenblade21">GitHub</a></li>
+    <li><a href="mailto:[EMAIL]">Email</a></li>
+  </ul>
+</header>
+<main id="main" class="article">
+<a class="back" href="../index.html#work">← All work</a>
+<h1>Mobile banking security risk assessment</h1>
+<p class="meta">Security · eKYC · Fraud prevention · MSc Artificial Intelligence, 2026</p>
+
+<h2>Overview</h2>
+<p>A security risk assessment of a retail mobile banking app across three customer journeys: remote account opening, login and fund transfer. The scenario draws on my professional work in eKYC, tested against peer-reviewed evidence.</p>
+
+<h2>Three principal threats</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Journey</th><th>Threat</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Account opening</td><td>Deepfake identity fraud</td><td>A video synthesised from one photo can pass facial liveness checks; Li et al. (2022) found most commercial liveness services they tested lacked deepfake detection.</td></tr>
+<tr><td>Login</td><td>Real-time phishing</td><td>A fake site relays the password and one-time passcode to the real service; Tolbert et al. (2022) showed this defeated every phone-based authenticator tested.</td></tr>
+<tr><td>Transfer</td><td>Authorised push payment (APP) fraud</td><td>The customer is manipulated into sending money themselves, so authentication cannot stop it (Braithwaite, 2024).</td></tr>
+</tbody></table></div>
+
+<h2>Recommendations</h2>
+<ul>
+<li><strong>Onboarding:</strong> combine liveness and injection-attack detection, encrypt identity data, and refer high-risk applications to manual review, while watching for unequal error rates across demographic groups (Fang et al., 2024).</li>
+<li><strong>Login:</strong> move to device-bound FIDO2 passkeys, which resist relay attacks (Lassak et al., 2024).</li>
+<li><strong>Transfer:</strong> add payment-risk checks and friction for unusual payees, alongside customer warnings.</li>
+</ul>
+
+<h2>What I learned</h2>
+<p>The three risks are connected: an account opened under a false identity can later receive the proceeds of push-payment fraud, so controls need to be layered across the whole journey. Every control also has a cost, such as friction for genuine customers, and a good assessment states it. Next time I would narrow the scope earlier and rate each risk by likelihood and impact.</p>
+
+<footer>Key sources: Li et al. (2022) USENIX Security; Tolbert et al. (2022) ICICS; Braithwaite (2024) Journal of Financial Regulation; Fang et al. (2024) Pattern Recognition; Lassak et al. (2024) USENIX Security.</footer>
+</main>
+</body>
+</html>
