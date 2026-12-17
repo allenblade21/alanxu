@@ -42,6 +42,9 @@ section h2{font-size:24px;margin:0 0 16px}
 .module{display:flex;flex-direction:column;gap:8px;min-height:170px;padding:26px;border-radius:10px;text-decoration:none;color:#fff;background:var(--side);transition:transform .15s ease,background .15s ease}
 .module:nth-child(2){background:var(--accent)}.module:nth-child(3){background:#3d5a66}.module:nth-child(4){background:#5b6b4f}
 .module:hover{color:#fff;transform:translateY(-3px);background:#14201f}
+.modules.single{grid-template-columns:1fr}
+.modules.single .module{min-height:220px;padding:36px}
+.modules.single .m-title{font-size:28px}
 .m-title{font-size:22px;font-weight:700}
 .m-desc{font-size:15px;color:#e1e7e5;flex-grow:1}
 .m-go{font-size:14px;font-weight:600}
